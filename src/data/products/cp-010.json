@@ -2,7 +2,7 @@
   "id": "cp-010",
   "number": 10,
   "model": "jolie",
-  "status": "available",
+  "status": "sold",
   "price": 55,
   "colour": "blu-notte",
   "lining": "geometrico",
@@ -20,9 +20,9 @@
     }
   ],
   "createdAt": "2026-11-24T20:11:59.907Z",
-  "updatedAt": "2026-11-24T20:20:42Z",
-  "soldAt": null,
-  "soldChannel": null,
+  "updatedAt": "2026-11-29T09:49:00Z",
+  "soldAt": "2026-11-29T09:49:00Z",
+  "soldChannel": "manual",
   "zahls": {
     "amount": 5500,
     "shippingFee": 900,
