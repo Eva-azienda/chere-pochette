@@ -2,7 +2,7 @@
   "id": "cp-012",
   "number": 12,
   "model": "jolie",
-  "status": "available",
+  "status": "hidden",
   "price": 55,
   "colour": "beige",
   "lining": "tinta-unita",
@@ -20,7 +20,7 @@
     }
   ],
   "createdAt": "2026-11-24T20:11:59.907Z",
-  "updatedAt": "2026-11-24T20:20:42Z",
+  "updatedAt": "2026-11-29T09:48:02Z",
   "soldAt": null,
   "soldChannel": null,
   "zahls": {
