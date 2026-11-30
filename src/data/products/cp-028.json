@@ -1,0 +1,27 @@
+{
+  "id": "cp-028",
+  "number": 28,
+  "model": "coquette",
+  "status": "available",
+  "price": 55,
+  "colour": "beige",
+  "lining": "animalier",
+  "note": "",
+  "photos": [
+    {
+      "src": "media/products/cp-028/1",
+      "w": 864,
+      "h": 1536
+    },
+    {
+      "src": "media/products/cp-028/2",
+      "w": 1086,
+      "h": 1448
+    }
+  ],
+  "createdAt": "2026-11-30T07:38:37Z",
+  "updatedAt": "2026-11-30T07:38:37Z",
+  "soldAt": null,
+  "soldChannel": null,
+  "zahls": null
+}
