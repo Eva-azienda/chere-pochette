@@ -12,6 +12,7 @@ import { roleDescription, team } from '../lib/catalog';
 interface Props { lang: Lang; }
 const { lang } = Astro.props;
 const { t } = useTranslations(lang);
+const givenName = (name: string) => name.split(/\s+/, 1)[0];
 const ceo = team.find((m) => m.roleCode === 'CEO');
 const cao = team.find((m) => m.roleCode === 'CAO');
 const remaining = team.filter((m) => m.roleCode !== 'CEO' && m.roleCode !== 'CAO');
@@ -23,7 +24,7 @@ if (!ceo || !cao || remaining.length !== 5) throw new Error('Team organigram: ex
   <a class="member member--chief" href={localePath(lang, 'team/' + ceo.slug + '/')}>
     <TeamAvatar member={ceo} lead />
     <span class="member__code">{ceo.roleCode}</span>
-    <span class="member__name">{ceo.name}</span>
+    <span class="member__name">{givenName(ceo.name)}</span>
     <span class="member__role">{roleDescription(ceo, lang)}</span>
     <span class="member__more" aria-hidden="true">→</span>
   </a>
@@ -32,7 +33,7 @@ if (!ceo || !cao || remaining.length !== 5) throw new Error('Team organigram: ex
   <a class="member member--admin" href={localePath(lang, 'team/' + cao.slug + '/')}>
     <TeamAvatar member={cao} />
     <span class="member__code">{cao.roleCode}</span>
-    <span class="member__name">{cao.name}</span>
+    <span class="member__name">{givenName(cao.name)}</span>
     <span class="member__role">{roleDescription(cao, lang)}</span>
     <span class="member__more" aria-hidden="true">→</span>
   </a>
@@ -47,7 +48,7 @@ if (!ceo || !cao || remaining.length !== 5) throw new Error('Team organigram: ex
           <a class="member" href={localePath(lang, 'team/' + member.slug + '/')}>
             <TeamAvatar member={member} />
             <span class="member__code">{member.roleCode}</span>
-            <span class="member__name">{member.name}</span>
+            <span class="member__name">{givenName(member.name)}</span>
             <span class="member__role">{roleDescription(member, lang)}</span>
             <span class="member__more" aria-hidden="true">→</span>
           </a>

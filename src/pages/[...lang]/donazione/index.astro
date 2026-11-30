@@ -9,7 +9,8 @@ export function getStaticPaths() {
 
 const { lang } = Astro.props as { lang: Lang };
 const { t, pageMeta } = useTranslations(lang);
-const amount = 'CHF 5.–';
+// Keep the currency and amount together when the intro wraps.
+const amount = lang === 'it' ? '5\u00a0fr' : 'CHF\u00a05.–';
 ---
 
 <BaseLayout lang={lang} path="donazione/" {...pageMeta('donation', { amount })}>
