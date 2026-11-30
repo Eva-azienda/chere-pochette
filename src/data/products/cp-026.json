@@ -1,0 +1,27 @@
+{
+  "id": "cp-026",
+  "number": 26,
+  "model": "coquette",
+  "status": "available",
+  "price": 55,
+  "colour": "verde-oliva",
+  "lining": "tinta-unita",
+  "note": "",
+  "photos": [
+    {
+      "src": "media/products/cp-026/1",
+      "w": 864,
+      "h": 1536
+    },
+    {
+      "src": "media/products/cp-026/2",
+      "w": 1024,
+      "h": 1536
+    }
+  ],
+  "createdAt": "2026-11-30T07:38:37Z",
+  "updatedAt": "2026-11-30T07:38:37Z",
+  "soldAt": null,
+  "soldChannel": null,
+  "zahls": null
+}
