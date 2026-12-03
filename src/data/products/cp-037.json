@@ -1,0 +1,27 @@
+{
+  "id": "cp-037",
+  "number": 37,
+  "model": "jolie",
+  "status": "available",
+  "price": 55,
+  "colour": "corallo",
+  "lining": "multicolore",
+  "note": "",
+  "photos": [
+    {
+      "src": "media/products/cp-037/1",
+      "w": 864,
+      "h": 1536
+    },
+    {
+      "src": "media/products/cp-037/2",
+      "w": 1086,
+      "h": 1448
+    }
+  ],
+  "createdAt": "2026-12-03T12:59:05Z",
+  "updatedAt": "2026-12-03T12:59:05Z",
+  "soldAt": null,
+  "soldChannel": null,
+  "zahls": null
+}
