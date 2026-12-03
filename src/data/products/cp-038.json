@@ -1,0 +1,27 @@
+{
+  "id": "cp-038",
+  "number": 38,
+  "model": "jolie",
+  "status": "available",
+  "price": 55,
+  "colour": "rosa-antico",
+  "lining": "tinta-unita",
+  "note": "",
+  "photos": [
+    {
+      "src": "media/products/cp-038/1",
+      "w": 864,
+      "h": 1536
+    },
+    {
+      "src": "media/products/cp-038/2",
+      "w": 1024,
+      "h": 1536
+    }
+  ],
+  "createdAt": "2026-12-03T12:59:05Z",
+  "updatedAt": "2026-12-03T12:59:05Z",
+  "soldAt": null,
+  "soldChannel": null,
+  "zahls": null
+}
