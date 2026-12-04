@@ -2,7 +2,7 @@
   "id": "cp-022",
   "number": 22,
   "model": "coquette",
-  "status": "available",
+  "status": "hidden",
   "price": 55,
   "colour": "panna",
   "lining": "floreale",
@@ -20,7 +20,7 @@
     }
   ],
   "createdAt": "2026-11-24T20:40:59.417Z",
-  "updatedAt": "2026-11-24T20:48:12Z",
+  "updatedAt": "2026-12-04T10:47:42Z",
   "soldAt": null,
   "soldChannel": null,
   "zahls": {
