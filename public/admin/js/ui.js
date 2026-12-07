@@ -102,6 +102,11 @@ const ARTICLE_NUMBERS = new Map([
   ['cp-025', 38],
   ['cp-019', 5],
   ['cp-018', 36],
+  ['cp-017', 27],
+  ['cp-016', 2],
+  ['cp-015', 39],
+  ['cp-009', 3],
+  ['cp-006', 31],
 ]);
 
 /** Uses the number on the label where one has been recorded. */
