@@ -91,6 +91,27 @@ export function formatNumber(number) {
   return `N° ${String(number || 0).padStart(3, '0')}`;
 }
 
+// Numbers printed on the physical labels, keyed by the stable catalogue ID.
+const ARTICLE_NUMBERS = new Map([
+  ['cp-039', 52],
+  ['cp-038', 49],
+  ['cp-035', 23],
+  ['cp-032', 70],
+  ['cp-029', 55],
+  ['cp-028', 21],
+  ['cp-025', 38],
+  ['cp-019', 5],
+  ['cp-018', 36],
+]);
+
+/** Uses the number on the label where one has been recorded. */
+export function formatArticleNumber(product) {
+  const articleNumber = ARTICLE_NUMBERS.get(product.id);
+  return articleNumber == null
+    ? formatNumber(product.number)
+    : `Art. ${String(articleNumber).padStart(3, '0')}`;
+}
+
 /** ISO → "29.10.2026" */
 export function formatDate(iso) {
   if (!iso) return '';
@@ -125,7 +146,7 @@ export function labels(data) {
     lining: (id) => (find(linings, id) || {}).it || id || '–',
     /** "N° 012 · Belle · Bordeaux" */
     title(p) {
-      return [formatNumber(p.number), this.model(p.model), this.colour(p.colour)].join(' · ');
+      return [formatArticleNumber(p), this.model(p.model), this.colour(p.colour)].join(' · ');
     },
   };
 }

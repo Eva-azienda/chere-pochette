@@ -1,5 +1,5 @@
 /** Success screen after a save: "Fatto! La borsa sarà online tra circa 2 minuti". */
-import { h, icon, stickyBar, formatNumber } from '../ui.js';
+import { h, icon, stickyBar, formatArticleNumber } from '../ui.js';
 
 const MESSAGES = {
   create: (n) => `La borsa ${n} sarà online tra circa 2 minuti.`,
@@ -17,7 +17,7 @@ const MESSAGES = {
  * @param {{product: object, action: string}} result
  */
 export function renderDone(app, { product, action }) {
-  const n = formatNumber(product.number);
+  const n = formatArticleNumber(product);
   const message = (MESSAGES[action] || MESSAGES.edit)(n, product);
   const live = action !== 'delete' && product.status === 'available';
   // No top bar: it only repeated "Fatto!" (the big title below is the page heading).
