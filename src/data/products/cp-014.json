@@ -2,7 +2,7 @@
   "id": "cp-014",
   "number": 14,
   "model": "belle",
-  "status": "available",
+  "status": "hidden",
   "price": 55,
   "colour": "cammello-nero",
   "lining": "multicolore",
@@ -20,7 +20,7 @@
     }
   ],
   "createdAt": "2026-11-24T20:30:02.396Z",
-  "updatedAt": "2026-11-24T20:36:20Z",
+  "updatedAt": "2026-12-07T07:45:41Z",
   "soldAt": null,
   "soldChannel": null,
   "zahls": {
