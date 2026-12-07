@@ -2,7 +2,7 @@
   "id": "cp-013",
   "number": 13,
   "model": "jolie",
-  "status": "available",
+  "status": "hidden",
   "price": 55,
   "colour": "rosa-antico",
   "lining": "multicolore",
@@ -20,7 +20,7 @@
     }
   ],
   "createdAt": "2026-11-24T20:11:59.907Z",
-  "updatedAt": "2026-11-24T20:20:42Z",
+  "updatedAt": "2026-12-07T07:50:10Z",
   "soldAt": null,
   "soldChannel": null,
   "zahls": {
