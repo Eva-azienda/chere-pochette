@@ -2,7 +2,7 @@
  * Inventory home: publish status, online-payments status, tabs In vendita / Vendute / Nascoste,
  * "Esporta CSV", list of bags, "Aggiorna vendite ora" and the sticky "+ Nuova borsa" button.
  */
-import { h, icon, topbar, stickyBar, photoThumb, formatPrice, formatNumber, soldLine, labels, setChildren, toast } from '../ui.js';
+import { h, icon, topbar, stickyBar, photoThumb, formatPrice, formatArticleNumber, soldLine, labels, setChildren, toast } from '../ui.js';
 import { inventoryCsv, csvFilename } from '../csv.js';
 
 export const TABS = [
@@ -152,7 +152,7 @@ export function renderInventory(app) {
           'div',
           { class: 'card-body' },
           // "N° 012 · Belle" on one line, the colour (with its swatch) below: no awkward wrapping
-          h('p', { class: 'card-title' }, `${formatNumber(p.number)} · ${L.model(p.model)}`),
+          h('p', { class: 'card-title' }, `${formatArticleNumber(p)} · ${L.model(p.model)}`),
           h('p', { class: 'card-meta' },
             h('span', { class: 'swatch swatch-sm', 'aria-hidden': 'true', style: { background: L.colourHex(p.colour) } }),
             L.colour(p.colour)),

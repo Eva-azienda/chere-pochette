@@ -7,7 +7,7 @@
  * accidental "back" (photos already prepared are kept).
  */
 import {
-  h, icon, topbar, stickyBar, photoThumb, formatPrice, formatNumber, soldLine, labels,
+  h, icon, topbar, stickyBar, photoThumb, formatPrice, formatArticleNumber, soldLine, labels,
   confirmSheet, toast, progress,
 } from '../ui.js';
 import { prepareImage } from '../images.js';
@@ -413,7 +413,7 @@ export function renderProductForm(app, { product = null, draft }) {
 
   /** Status buttons of the edit screen. Unsaved edits are saved in the same commit. */
   async function statusAction(action) {
-    const n = formatNumber(product.number);
+    const n = formatArticleNumber(product);
     const cfg = {
       sold: {
         status: 'sold', title: `Segnare ${n} come venduta?`,
@@ -446,7 +446,7 @@ export function renderProductForm(app, { product = null, draft }) {
 
   async function deleteProduct() {
     const ok = await confirmSheet({
-      title: `Eliminare ${formatNumber(product.number)}?`,
+      title: `Eliminare ${formatArticleNumber(product)}?`,
       text: 'La borsa e le sue foto verranno cancellate per sempre. Se è stata venduta, usa invece «Segna come venduta».',
       confirmLabel: 'Elimina per sempre',
       danger: true,
@@ -530,7 +530,7 @@ export function renderProductForm(app, { product = null, draft }) {
     'div',
     { class: 'screen' },
     topbar({
-      title: isNew ? 'Nuova borsa' : formatNumber(product.number),
+      title: isNew ? 'Nuova borsa' : formatArticleNumber(product),
       subtitle: isNew ? 'Inventario' : `${L.model(product.model)} · ${L.colour(product.colour)}`,
       onBack: () => app.goBack(),
       backLabel: 'Torna all’inventario',
