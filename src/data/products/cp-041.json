@@ -1,0 +1,27 @@
+{
+  "id": "cp-041",
+  "number": 41,
+  "model": "belle",
+  "status": "available",
+  "price": 55,
+  "colour": "rosa-cipria",
+  "lining": "pois",
+  "note": "",
+  "photos": [
+    {
+      "src": "media/products/cp-041/1",
+      "w": 1600,
+      "h": 2844
+    },
+    {
+      "src": "media/products/cp-041/2",
+      "w": 1024,
+      "h": 1536
+    }
+  ],
+  "createdAt": "2026-12-08T09:34:09Z",
+  "updatedAt": "2026-12-08T09:34:09Z",
+  "soldAt": null,
+  "soldChannel": null,
+  "zahls": null
+}
