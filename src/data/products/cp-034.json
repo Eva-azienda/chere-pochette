@@ -2,7 +2,7 @@
   "id": "cp-034",
   "number": 34,
   "model": "coquette",
-  "status": "hidden",
+  "status": "sold",
   "price": 55,
   "colour": "nero",
   "lining": "multicolore",
@@ -20,8 +20,8 @@
     }
   ],
   "createdAt": "2026-11-30T08:12:53Z",
-  "updatedAt": "2026-12-07T07:42:26Z",
-  "soldAt": null,
-  "soldChannel": null,
+  "updatedAt": "2026-12-08T09:36:12Z",
+  "soldAt": "2026-12-08T09:36:12Z",
+  "soldChannel": "manual",
   "zahls": null
 }
