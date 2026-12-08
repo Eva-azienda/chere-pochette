@@ -2,7 +2,7 @@
   "id": "cp-036",
   "number": 36,
   "model": "jolie",
-  "status": "hidden",
+  "status": "sold",
   "price": 55,
   "colour": "azzurro",
   "lining": "multicolore",
@@ -20,8 +20,8 @@
     }
   ],
   "createdAt": "2026-12-03T12:59:05Z",
-  "updatedAt": "2026-12-07T07:36:26Z",
-  "soldAt": null,
-  "soldChannel": null,
+  "updatedAt": "2026-12-08T09:36:00Z",
+  "soldAt": "2026-12-08T09:36:00Z",
+  "soldChannel": "manual",
   "zahls": null
 }
