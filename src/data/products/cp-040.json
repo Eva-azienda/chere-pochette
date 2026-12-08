@@ -1,0 +1,27 @@
+{
+  "id": "cp-040",
+  "number": 40,
+  "model": "coquette",
+  "status": "available",
+  "price": 55,
+  "colour": "azzurro",
+  "lining": "tinta-unita",
+  "note": "Tracolla oro inclusa",
+  "photos": [
+    {
+      "src": "media/products/cp-040/1",
+      "w": 1600,
+      "h": 2844
+    },
+    {
+      "src": "media/products/cp-040/2",
+      "w": 1086,
+      "h": 1448
+    }
+  ],
+  "createdAt": "2026-12-08T09:33:09Z",
+  "updatedAt": "2026-12-08T09:33:09Z",
+  "soldAt": null,
+  "soldChannel": null,
+  "zahls": null
+}
