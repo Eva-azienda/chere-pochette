@@ -6,7 +6,7 @@
   "price": 55,
   "colour": "azzurro",
   "lining": "tinta-unita",
-  "note": "Tracolla oro inclusa",
+  "note": "",
   "photos": [
     {
       "src": "media/products/cp-040/1",
@@ -20,7 +20,7 @@
     }
   ],
   "createdAt": "2026-12-08T09:33:09Z",
-  "updatedAt": "2026-12-08T09:33:09Z",
+  "updatedAt": "2026-12-08T09:34:42Z",
   "soldAt": null,
   "soldChannel": null,
   "zahls": null
