@@ -1,0 +1,27 @@
+{
+  "id": "cp-042",
+  "number": 42,
+  "model": "belle",
+  "status": "available",
+  "price": 55,
+  "colour": "rosso",
+  "lining": "tinta-unita",
+  "note": "",
+  "photos": [
+    {
+      "src": "media/products/cp-042/1",
+      "w": 1600,
+      "h": 2844
+    },
+    {
+      "src": "media/products/cp-042/2",
+      "w": 1086,
+      "h": 1448
+    }
+  ],
+  "createdAt": "2026-12-08T09:35:19Z",
+  "updatedAt": "2026-12-08T09:35:19Z",
+  "soldAt": null,
+  "soldChannel": null,
+  "zahls": null
+}
