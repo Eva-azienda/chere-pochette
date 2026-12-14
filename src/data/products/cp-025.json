@@ -2,7 +2,7 @@
   "id": "cp-025",
   "number": 25,
   "model": "coquette",
-  "status": "available",
+  "status": "sold",
   "price": 55,
   "colour": "rosso",
   "lining": "multicolore",
@@ -20,9 +20,9 @@
     }
   ],
   "createdAt": "2026-11-24T20:53:51Z",
-  "updatedAt": "2026-11-24T20:57:11Z",
-  "soldAt": null,
-  "soldChannel": null,
+  "updatedAt": "2026-12-14T08:27:55Z",
+  "soldAt": "2026-12-14T08:27:55Z",
+  "soldChannel": "manual",
   "zahls": {
     "amount": 5500,
     "shippingFee": 900,
