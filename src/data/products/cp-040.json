@@ -2,7 +2,7 @@
   "id": "cp-040",
   "number": 40,
   "model": "coquette",
-  "status": "available",
+  "status": "sold",
   "price": 55,
   "colour": "azzurro",
   "lining": "tinta-unita",
@@ -20,8 +20,8 @@
     }
   ],
   "createdAt": "2026-12-08T09:33:09Z",
-  "updatedAt": "2026-12-08T09:34:42Z",
-  "soldAt": null,
-  "soldChannel": null,
+  "updatedAt": "2026-12-14T09:55:13Z",
+  "soldAt": "2026-12-14T09:55:13Z",
+  "soldChannel": "manual",
   "zahls": null
 }
